@@ -1,0 +1,213 @@
+# Page snapshot
+
+```yaml
+- link "Big Bear Vans":
+  - /url: https://bigbearvans.com/
+  - img "Big Bear Vans"
+- navigation:
+  - list:
+    - listitem:
+      - link "Vans for Sale":
+        - /url: https://bigbearvans.com/camper-vans-for-sale-page/
+    - listitem:
+      - link "Portfolio":
+        - /url: https://bigbearvans.com/layout-page/
+    - listitem:
+      - link "3D Van Builder":
+        - /url: https://www.vanbuild3d.com/
+    - listitem:
+      - link "Discover":
+        - /url: https://bigbearvans.com/discover/
+- text: Dream By You, Design By Us
+- heading "Customized Camper Vans" [level=1]
+- paragraph: Buy, customize, or shop campervan accessories from Big Bear Vans today.
+- link "Vans for Sale":
+  - /url: https://bigbearvans.com/camper-vans-for-sale-page/
+- link "Custom Build":
+  - /url: https://calendly.com/info-bigbearvans/custom-build-your-campervan
+- link "View Montreal 170 AWD Blue Gray":
+  - /url: https://bigbearvans.com/montreal-170-awd-blue-gray-2025-new-sprinter-van/
+  - img "Montreal 170 AWD Blue Gray"
+  - text: For Sale $196,000
+  - heading "Montreal 170 AWD Blue Gray" [level=3]
+  - text: Our Montreal 170 AWD blue-gray is a thoroughly insulated and winter-ready campervan, which is designed for 4-5 people.
+  - heading "For Sale" [level=4]
+- link "View Santa Monica V6 Turbo Van":
+  - /url: https://bigbearvans.com/santa-monica-v6-turbo/
+  - img "Santa Monica V6 Turbo"
+  - text: For Sale $224,543
+  - heading "Santa Monica V6 Turbo" [level=3]
+  - text: The Santa Monica V6 Turbo is the ultimate adventure vehicle. With its powerful V6 Turbo engine.
+  - heading "For Sale" [level=4]
+- link "View Santa Monica Grey Gas":
+  - /url: https://bigbearvans.com/rwd-144-high-roof-santa-monica/
+  - img "Santa Monica Grey Gas"
+  - text: Sold $139,000
+  - heading "Santa Monica Gray Gas" [level=3]
+  - text: The Santa Monica Gray Gas is the perfect blend of style, comfort, and adventure. This custom camper van features a spacious interior with ample storage.
+  - heading "Sold" [level=4]
+- link "Explore Vans For Sale":
+  - /url: https://bigbearvans.com/camper-vans-for-sale-page/
+  - paragraph: Explore Vans For Sale
+- img "about us"
+- link "Start Your Dream Build":
+  - /url: https://calendly.com/info-bigbearvans/custom-build-your-campervan
+  - paragraph: Start Your Dream Build
+- link:
+  - /url: https://bigbearvans.com/amsterdam-campervan/
+- heading "Amsterdam" [level=2]:
+  - link "Amsterdam":
+    - /url: https://bigbearvans.com/amsterdam-campervan/
+- link:
+  - /url: https://bigbearvans.com/carlsbad-campervan/
+- heading "Carlsbad" [level=2]:
+  - link "Carlsbad":
+    - /url: https://bigbearvans.com/carlsbad-campervan/
+- link:
+  - /url: https://bigbearvans.com/vermont-campervan/
+- heading "Vermont Van" [level=2]:
+  - link "Vermont Van":
+    - /url: https://bigbearvans.com/vermont-campervan/
+- heading "Explore More" [level=4]:
+  - button "Explore More"
+- paragraph: No cookie-cutter builds here. Big Bear Vans is a fully custom engineering company with a 3D scanner and two CNC machines that create any configuration and style you want in your campervan. From pet-friendly campervans and mobile office vans to family van layouts, we have successfully created more than 85 customized campervans with 5-star ratings.
+- paragraph: "From first call to last key handover, we guide and support you at every step. Unlike other RV dealers, Big Bear Vans provides after-build support to its customers. We offer:"
+- list:
+  - listitem: 1-year warranty or 3-year extended warranty on our craftsmanship.
+  - listitem: 24/7 roadside support for you.
+  - listitem: Visit our shop for servicing and installing upgrades.
+  - listitem: Remote assistance on warranty issues.
+- paragraph: At Big Bear Vans, we use state-of-the-art CNC (Computer Numerical Control) technology to take your van customization to the next level. Every van component is designed by 3D CAD, cut by CNC machines, and scanned by 3D scanners to ensure precise cuts and the best quality.
+- paragraph: Big Bear Vans is known for using top-notch materials in camper vans. From CNC-cut cabinets and eco-friendly insulation to durable flooring and a compact bathroom, we use only the best and the lightest materials to ensure your van stands the test of time.
+- paragraph: Our customised campervans are equipped with all the necessary van accessories, like campervan solar panels, lithium battery banks, high-capacity water tanks, etc. They are designed to handle all the off-grid escapes, bumpy rides, and cross-country trips.
+- heading "Start Your Custom Build" [level=4]:
+  - button "Start Your Custom Build"
+- paragraph: Check our blog to learn everything about the vanlife, custom Sprinter vans, and other campervans.
+- link "The Ultimate Guide to Choosing the Sprinter Camper Van for Sale":
+  - /url: https://bigbearvans.com/the-ultimate-guide-to-choosing-the-sprinter-camper-van-for-sale/
+  - img "The Ultimate Guide to Choosing the Sprinter Camper Van for Sale"
+- heading "The Ultimate Guide to Choosing the Sprinter Camper Van for Sale" [level=2]:
+  - link "The Ultimate Guide to Choosing the Sprinter Camper Van for Sale":
+    - /url: https://bigbearvans.com/the-ultimate-guide-to-choosing-the-sprinter-camper-van-for-sale/
+- paragraph: Why the Sprinter Camper Van Is A Game Changer Are you one of those who is more on the…
+- link "Learn more":
+  - /url: https://bigbearvans.com/the-ultimate-guide-to-choosing-the-sprinter-camper-van-for-sale/
+- 'link "Living the Dream: How Camper Vans for Life Can Be Your Full-Time Home"':
+  - /url: https://bigbearvans.com/living-the-dream-how-camper-vans-for-life-can-be-your-full-time-home/
+  - 'img "Living the Dream: How Camper Vans for Life Can Be Your Full-Time Home"'
+- 'heading "Living the Dream: How Camper Vans for Life Can Be Your Full-Time Home" [level=2]':
+  - 'link "Living the Dream: How Camper Vans for Life Can Be Your Full-Time Home"':
+    - /url: https://bigbearvans.com/living-the-dream-how-camper-vans-for-life-can-be-your-full-time-home/
+- paragraph: With a sudden surge in property prices and a growing trend towards technology, more and more people are embracing van…
+- link "Learn more":
+  - /url: https://bigbearvans.com/living-the-dream-how-camper-vans-for-life-can-be-your-full-time-home/
+- link "Reasons to choose a Camper Van for Life Adventures":
+  - /url: https://bigbearvans.com/reasons-to-choose-a-camper-van-for-life-adventures/
+  - img "Reasons to choose a Camper Van for Life Adventures"
+- heading "Reasons to choose a Camper Van for Life Adventures" [level=2]:
+  - link "Reasons to choose a Camper Van for Life Adventures":
+    - /url: https://bigbearvans.com/reasons-to-choose-a-camper-van-for-life-adventures/
+- paragraph: Do you think about living truly free, having fun and going to a new location every day? The dream can…
+- link "Learn more":
+  - /url: https://bigbearvans.com/reasons-to-choose-a-camper-van-for-life-adventures/
+- heading "Click For More" [level=4]:
+  - button "Click For More"
+- heading "Contact Us" [level=2]
+- paragraph: Schedule a Free Consultation Call Today
+- paragraph: Have questions? Let’s talk. Book a free call with our experts in California and discuss your vision with us.
+- iframe
+- paragraph: Prefer Email? Send us your questions, and we’ll get back to you ASAP!
+- paragraph:
+  - link "+1 (951) 441-9719":
+    - /url: tel:+1 (951) 441-9719
+- paragraph:
+  - link "bigbearvans@gmail.com":
+    - /url: mailto:bigbearvans@gmail.com
+- link "320 W Big Bear Blvd, Big Bear City, California, 92314, USA":
+  - /url: https://maps.app.goo.gl/EWdpTc99DdqgWbLc8
+- status
+- list
+- form "Contact form":
+  - group
+  - paragraph:
+    - text: Your Name
+    - textbox "Your Name"
+  - paragraph:
+    - text: Your Phone Number
+    - textbox "Your Phone Number"
+  - paragraph:
+    - text: Your Email
+    - textbox "Your Email"
+  - paragraph:
+    - text: Your Message (optional)
+    - textbox "Your Message (optional)"
+  - paragraph:
+    - button "Submit"
+- contentinfo
+- img
+- img
+- link "Big Bear Vans":
+  - /url: https://bigbearvans.com/
+  - img "Big Bear Vans"
+- paragraph: Wherever the road leads you is your home. Our custom campers—be it Transit or Sprinter camper vans—are designed to make every journey memorable.
+- link "Facebook":
+  - /url: https://www.facebook.com/bigbearvans
+  - text: Facebook
+  - img
+- link "Twitter":
+  - /url: https://x.com/i/flow/login?redirect_after_login=%2Fbigbearvans_
+  - text: Twitter
+  - img
+- link "Youtube":
+  - /url: https://www.youtube.com/channel/UCQFzU9eB7Aa8x_E9ov1hD7w
+  - text: Youtube
+  - img
+- link "Instagram":
+  - /url: https://www.instagram.com/bigbearvans/
+  - text: Instagram
+  - img
+- heading "Quick Link" [level=2]
+- list:
+  - listitem:
+    - link "Home":
+      - /url: https://bigbearvans.com/
+  - listitem:
+    - link "Vans For Sale":
+      - /url: https://bigbearvans.com/vans-for-sale/
+  - listitem:
+    - link "Portfolio":
+      - /url: https://bigbearvans.com/layout-page/
+  - listitem:
+    - link "About Us":
+      - /url: https://bigbearvans.com/about-us/
+  - listitem:
+    - link "Career":
+      - /url: https://bigbearvans.com/careers/
+  - listitem:
+    - link "Blog":
+      - /url: https://bigbearvans.com/blog-page/
+  - listitem:
+    - link "FAQ":
+      - /url: https://bigbearvans.com/faqs/
+- heading "Business Hours" [level=2]
+- paragraph: "Monday – Saturday: 9 AM – 6 PM Sunday: By Appointment"
+- text: "320 W Big Bear Blvd, Big Bear City California, 92314, USA Tel:"
+- link "+1 (951) 441-9748":
+  - /url: tel:(951) 441-9748
+- text: "Tel: +1"
+- link "(951) 441-9719":
+  - /url: tel:(951) 441-9719
+- text: "Email:"
+- link "info@bigbearvans.com":
+  - /url: mailto:info@bigbearvans.com
+- paragraph:
+  - text: Copyright © 2024
+  - link "Big Bear Vans":
+    - /url: https://bigbearvans.com/
+  - text: "| Powered by"
+  - link "Big Bear Vans":
+    - /url: https://bigbearvans.com/
+- img
+- text: desktop
+- img
+```
